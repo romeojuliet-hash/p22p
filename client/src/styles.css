@@ -1,0 +1,55 @@
+/* styles.css */
+
+.app-container {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+textarea {
+  width: 100%;
+  max-width: 400px;
+  height: 100px;
+  margin-top: 1rem;
+  border-radius: 8px;
+  padding: 0.5rem;
+  font-size: 14px;
+  border: none;
+  resize: none;
+}
+
+.qr-section {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.connected-section {
+  margin-top: 2rem;
+}
+
+.connection-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
